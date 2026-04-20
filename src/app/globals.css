@@ -1,0 +1,202 @@
+@import "tailwindcss";
+
+/* ---- Light (default) ---- */
+:root,
+[data-theme="light"] {
+  --background: #fafafb;
+  --surface: #ffffff;
+  --foreground: #0a0a14;
+  --muted: #5e5e77;
+  --border: rgba(10, 10, 20, 0.08);
+  --card: rgba(255, 255, 255, 0.72);
+  --chip: rgba(10, 10, 20, 0.04);
+  --chip-border: rgba(10, 10, 20, 0.08);
+  --accent: #8b5cf6;
+  --grad-a: rgba(139, 92, 246, 0.12);
+  --grad-b: rgba(236, 72, 153, 0.10);
+  --grad-c: rgba(56, 189, 248, 0.10);
+  --display-font: var(--font-fraunces), ui-serif, Georgia, serif;
+  --body-font: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --hero-scrim: rgba(250, 250, 251, 1);
+  --hero-scrim-60: rgba(250, 250, 251, 0.6);
+  --selection: rgba(139, 92, 246, 0.25);
+}
+
+/* ---- Dark ---- */
+[data-theme="dark"] {
+  --background: #07060f;
+  --surface: #0f0e1f;
+  --foreground: #f4f4f8;
+  --muted: #9b9bb3;
+  --border: rgba(255, 255, 255, 0.10);
+  --card: rgba(255, 255, 255, 0.04);
+  --chip: rgba(255, 255, 255, 0.06);
+  --chip-border: rgba(255, 255, 255, 0.10);
+  --accent: #a78bfa;
+  --grad-a: rgba(139, 92, 246, 0.22);
+  --grad-b: rgba(236, 72, 153, 0.16);
+  --grad-c: rgba(56, 189, 248, 0.14);
+  --hero-scrim: rgba(7, 6, 15, 1);
+  --hero-scrim-60: rgba(7, 6, 15, 0.6);
+  --selection: rgba(139, 92, 246, 0.40);
+}
+
+/* ---- Dyslexic ---- */
+[data-theme="dyslexic"] {
+  --background: #fdf6e3;
+  --surface: #fbf1d4;
+  --foreground: #1a1a1a;
+  --muted: #4d4d4d;
+  --border: rgba(0, 0, 0, 0.12);
+  --card: rgba(255, 255, 255, 0.55);
+  --chip: rgba(0, 0, 0, 0.04);
+  --chip-border: rgba(0, 0, 0, 0.12);
+  --accent: #7e3eaf;
+  --grad-a: rgba(126, 62, 175, 0.10);
+  --grad-b: rgba(200, 120, 40, 0.08);
+  --grad-c: rgba(80, 130, 80, 0.08);
+  --display-font: var(--font-atkinson), "Atkinson Hyperlegible", system-ui, sans-serif;
+  --body-font: var(--font-atkinson), "Atkinson Hyperlegible", system-ui, sans-serif;
+  --hero-scrim: rgba(253, 246, 227, 1);
+  --hero-scrim-60: rgba(253, 246, 227, 0.6);
+  --selection: rgba(126, 62, 175, 0.25);
+}
+
+[data-theme="dyslexic"] body {
+  letter-spacing: 0.02em;
+  word-spacing: 0.05em;
+  line-height: 1.7;
+}
+
+[data-theme="dyslexic"] p,
+[data-theme="dyslexic"] li {
+  max-width: 68ch;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-card: var(--card);
+  --color-accent: var(--accent);
+  --font-sans: var(--body-font);
+  --font-display: var(--display-font);
+  --font-mono: var(--font-geist-mono);
+}
+
+html,
+body {
+  background: var(--background);
+  color: var(--foreground);
+  min-height: 100%;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body {
+  font-family: var(--body-font);
+  background-image:
+    radial-gradient(1200px 600px at 10% -10%, var(--grad-a), transparent 60%),
+    radial-gradient(900px 500px at 100% 0%, var(--grad-b), transparent 55%),
+    radial-gradient(700px 400px at 50% 100%, var(--grad-c), transparent 55%);
+  background-attachment: fixed;
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--display-font);
+  font-feature-settings: "ss01", "ss02", "liga";
+  letter-spacing: -0.015em;
+}
+
+[data-theme="dyslexic"] h1,
+[data-theme="dyslexic"] h2,
+[data-theme="dyslexic"] h3 {
+  letter-spacing: 0;
+}
+
+::selection {
+  background: var(--selection);
+  color: var(--foreground);
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.55s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.glass {
+  background: var(--card);
+  border: 1px solid var(--border);
+  backdrop-filter: blur(14px) saturate(140%);
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
+  box-shadow: 0 1px 2px rgba(10, 10, 20, 0.04);
+}
+
+[data-theme="dark"] .glass {
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.glass-hover {
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+.glass-hover:hover {
+  border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+  transform: translateY(-2px);
+  box-shadow: 0 20px 45px -20px color-mix(in srgb, var(--accent) 35%, transparent);
+}
+
+.chip {
+  background: var(--chip);
+  border: 1px solid var(--chip-border);
+  color: var(--muted);
+}
+
+.text-gradient {
+  background: linear-gradient(
+    90deg,
+    var(--foreground) 0%,
+    color-mix(in srgb, var(--accent) 85%, var(--foreground)) 55%,
+    #db2777 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.ring-focus:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 55%, transparent);
+}
+
+/* Scrollbars */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--foreground) 12%, transparent);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: color-mix(in srgb, var(--foreground) 24%, transparent);
+}
+
+/* Per-college accent — set via inline style on the hero wrapper */
+.college-themed {
+  --accent: var(--college-accent, #8b5cf6);
+}
+
+/* Noise overlay for a less-AI look */
+.grain::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.04;
+  background-image: url("data:image/svg+xml;utf8,<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}

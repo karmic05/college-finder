@@ -1,0 +1,157 @@
+{
+  "_source_note": "Listings fetched from HousingAnywhere & Spotahome public search pages. Prices in USD (approximate, converted at fetch time). Listings rotate; treat these as real samples, not guaranteed availability.",
+  "cities": {
+    "Boston": {
+      "source": "HousingAnywhere",
+      "source_url": "https://housinganywhere.com/s/Boston--United-States",
+      "listings": [
+        { "title": "Private room, Royal St, Allston", "price_usd": 1225, "type": "Private room", "url": "https://housinganywhere.com/room/ut1383718/us/Allston/royal-st" },
+        { "title": "Private room, Haskell Street, Boston", "price_usd": 1265, "type": "Private room", "url": "https://housinganywhere.com/room/ut1648960/us/Boston/haskell-street" },
+        { "title": "Private room, Walnut Park, Boston", "price_usd": 1224, "type": "Private room", "url": "https://housinganywhere.com/room/ut1678321/us/Boston/walnut-park" }
+      ]
+    },
+    "London": {
+      "source": "HousingAnywhere",
+      "source_url": "https://housinganywhere.com/s/London--United-Kingdom",
+      "listings": [
+        { "title": "Studio, Wraysbury Drive, West Drayton", "price_usd": 1306, "type": "Studio", "url": "https://housinganywhere.com/room/ut1648062/gb/West%20Drayton/wraysbury-drive" },
+        { "title": "Studio, Chapter Road, London", "price_usd": 1883, "type": "Studio", "url": "https://housinganywhere.com/room/ut1680918/gb/London/chapter-road" },
+        { "title": "Private room, Somerton Road, London", "price_usd": 1131, "type": "Private room", "url": "https://housinganywhere.com/room/ut1698278/gb/London/somerton-road" }
+      ]
+    },
+    "New York": {
+      "source": "HousingAnywhere",
+      "source_url": "https://housinganywhere.com/s/New-York--United-States",
+      "listings": [
+        { "title": "Studio, West 63rd Street, Manhattan", "price_usd": 4628, "type": "Studio", "url": "https://housinganywhere.com/room/ut1622418/us/New%20York%20City/west-63rd-street" },
+        { "title": "Shared room, Central Ave, Brooklyn", "price_usd": 1012, "type": "Shared room", "url": "https://housinganywhere.com/room/ut1457725/us/Brooklyn/central-ave" },
+        { "title": "Private room, Cornelia St, Brooklyn", "price_usd": 1485, "type": "Private room", "url": "https://housinganywhere.com/room/ut1457735/us/Brooklyn/cornelia-st" }
+      ]
+    },
+    "Amsterdam": {
+      "source": "HousingAnywhere",
+      "source_url": "https://housinganywhere.com/s/Amsterdam--Netherlands",
+      "listings": [
+        { "title": "Student residence, Moermanskkade, Amsterdam", "price_usd": 1841, "type": "Student residence", "url": "https://housinganywhere.com/s/Amsterdam--Netherlands/student-accommodation/student-experience-amsterdam-minervahaven-2491385" },
+        { "title": "Studio, Moermanskkade, Amsterdam", "price_usd": 1779, "type": "Studio", "url": "https://housinganywhere.com/room/ut1700885/nl/Amsterdam/moermanskkade" },
+        { "title": "Apartment, Onstein, Amsterdam", "price_usd": 2675, "type": "Apartment", "url": "https://housinganywhere.com/room/ut1697705/nl/Amsterdam/onstein" },
+        { "title": "Studio, Bos en Lommerplantsoen", "price_usd": 2140, "type": "Studio", "url": "https://housinganywhere.com/room/ut1172338/nl/Amsterdam/bos-en-lommerplantsoen" }
+      ]
+    },
+    "Paris": {
+      "source": "HousingAnywhere",
+      "source_url": "https://housinganywhere.com/s/Paris--France",
+      "listings": [
+        { "title": "Private room, Rue Jeanne d'Arc, Massy", "price_usd": 535, "type": "Private room", "url": "https://housinganywhere.com/room/ut1596901/fr/Massy/rue-jeanne-d-arc" },
+        { "title": "Private room, Rue des Pinsons, Créteil", "price_usd": 695, "type": "Private room", "url": "https://housinganywhere.com/room/ut1481610/fr/Cr%C3%A9teil/rue-des-pinsons" },
+        { "title": "Studio, Rue du Petit Bois, Montreuil", "price_usd": 872, "type": "Studio", "url": "https://housinganywhere.com/room/ut1588743/fr/Montreuil/rue-du-petit-bois" },
+        { "title": "Private room, Avenue du President Kennedy, Antony", "price_usd": 728, "type": "Private room", "url": "https://housinganywhere.com/room/ut1651087/fr/Antony/avenue-du-president-kennedy" }
+      ]
+    },
+    "Munich": {
+      "source": "HousingAnywhere",
+      "source_url": "https://housinganywhere.com/s/Munich--Germany",
+      "listings": [
+        { "title": "Student residence, Baierbrunner Str. 50", "price_usd": 1101, "type": "Student residence", "url": "https://housinganywhere.com/s/Munich--Germany/student-accommodation/home-and-co---munich-2296229" },
+        { "title": "Private room, Annette-Kolb-Anger", "price_usd": 829, "type": "Private room", "url": "https://housinganywhere.com/room/ut1697593/de/Munich/annette-kolb-anger" },
+        { "title": "Studio, Clarita-Bernhard-Straße", "price_usd": 1279, "type": "Studio", "url": "https://housinganywhere.com/room/ut1238261/de/Munich/clarita-bernhard-stra-e" },
+        { "title": "Private room, Alfred-Neumann-Anger", "price_usd": 717, "type": "Private room", "url": "https://housinganywhere.com/room/ut1697804/de/Munich/alfred-neumann-anger" }
+      ]
+    },
+    "Berlin": {
+      "source": "HousingAnywhere",
+      "source_url": "https://housinganywhere.com/s/Berlin--Germany",
+      "listings": [
+        { "title": "Studio, Nazarethkirchstraße", "price_usd": 696, "type": "Studio (from)", "url": "https://housinganywhere.com/s/Berlin--Germany/student-accommodation/village-m-berlin-1045099" },
+        { "title": "Studio, Ontarioseestraße", "price_usd": 952, "type": "Studio", "url": "https://housinganywhere.com/s/Berlin--Germany/student-accommodation/ontarioseestra-e-2490640" },
+        { "title": "Studio, Frankfurter Allee", "price_usd": 1060, "type": "Studio", "url": "https://housinganywhere.com/room/ut1472254/de/Berlin/frankfurter-allee" },
+        { "title": "Studio, Otto-Suhr-Allee", "price_usd": 1273, "type": "Studio", "url": "https://housinganywhere.com/room/ut1698757/de/Berlin/otto-suhr-allee" }
+      ]
+    },
+    "Barcelona": {
+      "source": "HousingAnywhere",
+      "source_url": "https://housinganywhere.com/s/Barcelona--Spain",
+      "listings": [
+        { "title": "Student residence, Carrer de Llull", "price_usd": 1101, "type": "Student residence", "url": "https://housinganywhere.com/s/Barcelona--Spain/student-accommodation/mi-campus---barcelona-1482595" },
+        { "title": "Studio, Esplugues de Llobregat", "price_usd": 1615, "type": "Studio", "url": "https://housinganywhere.com/room/ut1697840/es/Esplugues%20de%20Llobregat/avenida-de-ahrensburg" },
+        { "title": "Student residence, Cristóbal de Moura", "price_usd": 1300, "type": "Student residence", "url": "https://housinganywhere.com/s/Barcelona--Spain/student-accommodation/carrer-de-crist-bal-de-moura-1686017" },
+        { "title": "Student residence, Carrer del Maresme", "price_usd": 890, "type": "Student residence", "url": "https://housinganywhere.com/s/Barcelona--Spain/student-accommodation/kley-barcelona-1765725" }
+      ]
+    },
+    "Milan": {
+      "source": "HousingAnywhere",
+      "source_url": "https://housinganywhere.com/s/Milan--Italy",
+      "listings": [
+        { "title": "Studio, Largo Vittorio Sereni", "price_usd": 963, "type": "Studio", "url": "https://housinganywhere.com/room/ut1693488/it/Milan/largo-vittorio-sereni" },
+        { "title": "Apartment, Viale Corsica", "price_usd": 1391, "type": "1-Bed Apartment", "url": "https://housinganywhere.com/room/ut1699384/it/Milan/viale-corsica" },
+        { "title": "Studio, Via Isaac Newton", "price_usd": 514, "type": "Studio", "url": "https://housinganywhere.com/room/ut1454350/it/Milan/via-isaac-newton" },
+        { "title": "Apartment, Corso Ventidue Marzo", "price_usd": 1231, "type": "1-Bed Apartment", "url": "https://housinganywhere.com/room/ut1695101/it/Milan/corso-ventidue-marzo" }
+      ]
+    },
+    "Dublin": {
+      "source": "HousingAnywhere",
+      "source_url": "https://housinganywhere.com/s/Dublin--Ireland",
+      "listings": [
+        { "title": "Private room, Phibsborough Road", "price_usd": 1044, "type": "Private room", "url": "https://housinganywhere.com/room/ut1340596/ie/Dublin/phibsborough-road" },
+        { "title": "Private room, Raphoe Road", "price_usd": 911, "type": "Private room", "url": "https://housinganywhere.com/room/ut1073408/ie/Dublin/raphoe-road" },
+        { "title": "Private room, Royal Canal Terrace", "price_usd": 1220, "type": "Private room", "url": "https://housinganywhere.com/room/ut962339/ie/Dublin/royal-canal-terrace" },
+        { "title": "Shared room, Blessington Street", "price_usd": 672, "type": "Shared room", "url": "https://housinganywhere.com/room/ut1117402/ie/Dublin/blessington-street" }
+      ]
+    },
+    "Rotterdam": {
+      "source": "HousingAnywhere",
+      "source_url": "https://housinganywhere.com/s/Rotterdam--Netherlands",
+      "listings": [
+        { "title": "Studio, Spruytstraat", "price_usd": 1048, "type": "Studio", "url": "https://housinganywhere.com/room/ut1235634/nl/Rotterdam/spruytstraat" },
+        { "title": "Studio, Mathenesserweg", "price_usd": 738, "type": "Studio", "url": "https://housinganywhere.com/room/ut1528664/nl/Rotterdam/mathenesserweg" },
+        { "title": "Studio, Avenue Concordia", "price_usd": 1192, "type": "Studio", "url": "https://housinganywhere.com/room/ut260695/nl/Rotterdam/avenue-concordia" }
+      ]
+    },
+    "Oxford": {
+      "source": "HousingAnywhere",
+      "source_url": "https://housinganywhere.com/s/Oxford--United-Kingdom",
+      "listings": [
+        { "title": "Apartment, Pinnocks Way", "price_usd": 3500, "type": "Apartment", "url": "https://housinganywhere.com/room/ut1684946/gb/Oxford/pinnocks-way" },
+        { "title": "House, Aldiss Drive, Kingston Bagpuize", "price_usd": 3000, "type": "House", "url": "https://housinganywhere.com/room/ut1605136/gb/Kingston%20Bagpuize/aldiss-drive" },
+        { "title": "Apartment, Alexandra Road", "price_usd": 4194, "type": "Apartment", "url": "https://housinganywhere.com/room/ut1594735/gb/Oxford/alexandra-road" },
+        { "title": "House, Girdlestone Road", "price_usd": 5000, "type": "House", "url": "https://housinganywhere.com/room/ut1660993/gb/Oxford/girdlestone-road" }
+      ]
+    },
+    "Stockholm": {
+      "source": "HousingAnywhere",
+      "source_url": "https://housinganywhere.com/s/Stockholm--Sweden",
+      "listings": [
+        { "title": "Studio, Garvis Carlssons Gata, Solna", "price_usd": 1691, "type": "Studio", "url": "https://housinganywhere.com/room/ut1699025/se/Solna/garvis-carlssons-gata" },
+        { "title": "Studio, Domherrevägen, Sollentuna", "price_usd": 810, "type": "Studio", "url": "https://housinganywhere.com/room/ut1683837/se/Sollentuna/domherrev-gen" },
+        { "title": "1-Bed Apartment, Barkarbyvägen, Järfälla", "price_usd": 1384, "type": "1-Bed Apartment", "url": "https://housinganywhere.com/room/ut1669438/se/J%C3%A4rf%C3%A4lla/barkarbyv-gen" }
+      ]
+    },
+    "Copenhagen": {
+      "source": "HousingAnywhere",
+      "source_url": "https://housinganywhere.com/s/Copenhagen--Denmark",
+      "listings": [
+        { "title": "Apartment, Muldager, Brøndbyvester", "price_usd": 1666, "type": "Apartment", "url": "https://housinganywhere.com/room/ut1697532/dk/Brøndbyvester/muldager" },
+        { "title": "Apartment, Sølvgade, Copenhagen", "price_usd": 2523, "type": "Apartment", "url": "https://housinganywhere.com/room/ut1695092/dk/København/sølvgade" },
+        { "title": "Private room, Virumvej", "price_usd": 693, "type": "Private room", "url": "https://housinganywhere.com/room/ut848690/dk/Virum/virumvej" }
+      ]
+    },
+    "Edinburgh": {
+      "source": "HousingAnywhere",
+      "source_url": "https://housinganywhere.com/s/Edinburgh--United-Kingdom",
+      "listings": [
+        { "title": "1-Bed Apartment, New Orchardfield", "price_usd": 2911, "type": "1-Bed Apartment", "url": "https://housinganywhere.com/room/ut1694334/gb/Edinburgh/new-orchardfield" },
+        { "title": "Private room, Gorgie Road", "price_usd": 969, "type": "Private room", "url": "https://housinganywhere.com/room/ut1688085/gb/Edinburgh/gorgie-road" },
+        { "title": "2-Bed Apartment, Caledonian Place", "price_usd": 4026, "type": "2-Bed Apartment", "url": "https://housinganywhere.com/room/ut1653824/gb/Edinburgh/caledonian-place" }
+      ]
+    },
+    "Madrid": {
+      "source": "Spotahome",
+      "source_url": "https://www.spotahome.com/s/madrid",
+      "listings": [
+        { "title": "Studio in Arapiles", "price_usd": 1070, "type": "Studio", "url": "https://www.spotahome.com/madrid/for-rent:studios/602424" },
+        { "title": "Room in Almenara Shared Flat", "price_usd": 696, "type": "Room", "url": "https://www.spotahome.com/madrid/for-rent:rooms/1521326" },
+        { "title": "2-Bed Apartment, Palos de Moguer", "price_usd": 2675, "type": "2-Bed Apartment", "url": "https://www.spotahome.com/madrid/for-rent:apartments/1569305" }
+      ]
+    }
+  }
+}
