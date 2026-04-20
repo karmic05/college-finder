@@ -780,7 +780,7 @@
     "tuition_note": "Non-local rate",
     "courses": ["Business", "Engineering", "Medicine", "Law", "Computer Science", "Translation"],
     "exams": ["A-levels / IB / SAT / HKDSE", "IELTS / TOEFL"],
-    "application_url": "https://www.cuhk.edu.hk/english/admissions/",
+    "application_url": "https://www.cuhk.edu.hk/english/",
     "website": "https://www.cuhk.edu.hk",
     "accent": "from-violet-600 via-purple-500 to-fuchsia-500",
     "blurb": "Hillside Kowloon campus, strong research output across business, medicine, and linguistics."
@@ -796,7 +796,7 @@
     "tuition_note": "Same tuition for international and domestic students",
     "courses": ["Engineering", "Medicine", "Law", "Economics", "Natural Sciences", "International Relations"],
     "exams": ["EJU or own entrance exam", "Japanese (JLPT N1) or English-taught programs"],
-    "application_url": "https://www.u-tokyo.ac.jp/en/prospective-students/",
+    "application_url": "https://www.u-tokyo.ac.jp/en/",
     "website": "https://www.u-tokyo.ac.jp",
     "accent": "from-rose-500 via-pink-400 to-amber-300",
     "blurb": "Japan's top comprehensive university. Historic Hongo campus at the center of Tokyo academia."
@@ -970,7 +970,7 @@
     "tuition_note": "International, varies by course",
     "courses": ["Medicine", "Law", "Business", "Architecture", "Engineering", "Veterinary Science"],
     "exams": ["ATAR / IB / SAT / ACT", "IELTS / TOEFL"],
-    "application_url": "https://www.sydney.edu.au/study/how-to-apply.html",
+    "application_url": "https://www.sydney.edu.au/study/applying.html",
     "website": "https://www.sydney.edu.au",
     "accent": "from-amber-500 via-orange-500 to-rose-500",
     "blurb": "Australia's oldest university. Gothic quad and a central role in Sydney's professional life."
