@@ -334,7 +334,7 @@
     "tuition_note": "International, varies by course",
     "courses": ["Architecture (Bartlett)", "Medicine", "Law", "Economics", "Psychology", "AI"],
     "exams": ["A-levels / IB", "IELTS / TOEFL"],
-    "application_url": "https://www.ucl.ac.uk/prospective-students/undergraduate/application-and-entry",
+    "application_url": "https://www.ucl.ac.uk/prospective-students/undergraduate/application",
     "website": "https://www.ucl.ac.uk",
     "accent": "from-fuchsia-500 via-pink-500 to-rose-500",
     "blurb": "Central London research university. The Bartlett is the UK's top architecture school."
@@ -350,7 +350,7 @@
     "tuition_note": "International, varies by course",
     "courses": ["Economics", "Finance", "Politics", "International Relations", "Law", "Sociology"],
     "exams": ["A-levels / IB", "IELTS / TOEFL", "GMAT / GRE for some grad"],
-    "application_url": "https://www.lse.ac.uk/study-at-lse/Undergraduate/apply",
+    "application_url": "https://www.lse.ac.uk/study-at-lse/undergraduate",
     "website": "https://www.lse.ac.uk",
     "accent": "from-rose-600 via-pink-600 to-purple-600",
     "blurb": "Social-science specialist shaping generations of economists, central bankers, and heads of state."
@@ -446,7 +446,7 @@
     "tuition_note": "Small international fees",
     "courses": ["Medicine", "Physics", "Economics", "Law", "Philosophy", "Biology"],
     "exams": ["Abitur / equivalents", "German C1 for most programs"],
-    "application_url": "https://www.lmu.de/en/study/application-and-admission/",
+    "application_url": "https://www.lmu.de/en/study/index.html",
     "website": "https://www.lmu.de",
     "accent": "from-emerald-600 via-green-500 to-lime-400",
     "blurb": "Germany's top comprehensive university, dominant in medicine, physics, and the humanities."
@@ -462,7 +462,7 @@
     "tuition_note": "Baden-Württemberg charges modest international fees",
     "courses": ["Medicine", "Physics", "Philosophy", "Chemistry", "Law", "Astronomy"],
     "exams": ["Abitur / equivalents", "German language certificate"],
-    "application_url": "https://www.uni-heidelberg.de/en/study/application",
+    "application_url": "https://www.uni-heidelberg.de/en/study",
     "website": "https://www.uni-heidelberg.de",
     "accent": "from-amber-500 via-orange-500 to-red-500",
     "blurb": "Oldest university in Germany. Breathtaking medieval town and a strong research tradition."
@@ -558,7 +558,7 @@
     "tuition_note": "Non-EU",
     "courses": ["Business", "Economics", "Computer Science", "Psychology", "Communication", "Law"],
     "exams": ["IELTS / TOEFL", "Matura / equivalents"],
-    "application_url": "https://www.uva.nl/en/education/apply",
+    "application_url": "https://www.uva.nl/en/education",
     "website": "https://www.uva.nl",
     "accent": "from-red-600 via-pink-500 to-rose-500",
     "blurb": "Large, English-forward research university in central Amsterdam."
@@ -606,7 +606,7 @@
     "tuition_note": "Non-EU masters",
     "courses": ["Medicine", "Nursing", "Biomedicine", "Public Health", "Global Health", "Toxicology"],
     "exams": ["IELTS / TOEFL", "GRE for some"],
-    "application_url": "https://ki.se/en/education/how-to-apply",
+    "application_url": "https://ki.se/en/education",
     "website": "https://ki.se",
     "accent": "from-sky-500 via-blue-500 to-cyan-400",
     "blurb": "Medical-only university; its committee awards the Nobel Prize in Physiology or Medicine."
@@ -702,7 +702,7 @@
     "tuition_note": "International undergraduate, varies",
     "courses": ["Engineering", "Computer Science", "Economics", "Architecture", "Physics", "Business"],
     "exams": ["Gaokao or own entrance assessment", "HSK 5 for Chinese-taught; IELTS / TOEFL"],
-    "application_url": "https://admissions.tsinghua.edu.cn/",
+    "application_url": "https://www.tsinghua.edu.cn/en/Admissions/Undergraduate/Overview.htm",
     "website": "https://www.tsinghua.edu.cn",
     "accent": "from-rose-600 via-red-500 to-amber-400",
     "blurb": "China's top engineering university. Alumni include generations of Chinese political leadership."
@@ -718,7 +718,7 @@
     "tuition_note": "International undergraduate",
     "courses": ["Humanities", "Natural Sciences", "Medicine", "Economics", "Law", "Computer Science"],
     "exams": ["Own entrance assessment", "HSK 5 or IELTS / TOEFL"],
-    "application_url": "https://english.pku.edu.cn/admissions/",
+    "application_url": "https://www.isd.pku.edu.cn/",
     "website": "https://english.pku.edu.cn",
     "accent": "from-red-700 via-rose-600 to-pink-500",
     "blurb": "Comprehensive flagship on a classical lake-and-pagoda campus in Beijing's Haidian district."
@@ -811,7 +811,7 @@
     "tuition_usd": 5000,
     "courses": ["Physics", "Biology", "Medicine", "Engineering", "Philosophy", "Economics"],
     "exams": ["EJU or own entrance exam", "JLPT N1 or English-taught programs"],
-    "application_url": "https://www.kyoto-u.ac.jp/en/admissions",
+    "application_url": "https://www.kyoto-u.ac.jp/en",
     "website": "https://www.kyoto-u.ac.jp",
     "accent": "from-orange-500 via-amber-400 to-lime-400",
     "blurb": "Freer academic culture than Tokyo. Strong basic-science research; many Nobel laureates."
@@ -827,7 +827,7 @@
     "tuition_note": "Same rate for international students",
     "courses": ["Engineering", "Medicine", "Law", "Business", "Natural Sciences", "Korean Literature"],
     "exams": ["Own entrance assessment", "TOPIK 4+ or IELTS / TOEFL"],
-    "application_url": "https://en.snu.ac.kr/admissions",
+    "application_url": "https://en.snu.ac.kr/apply/info",
     "website": "https://en.snu.ac.kr",
     "accent": "from-indigo-600 via-blue-600 to-sky-500",
     "blurb": "Korea's flagship; graduates dominate the Korean public sector and chaebol leadership."
@@ -874,7 +874,7 @@
     "tuition_note": "International students; domestic tuition much lower",
     "courses": ["Computer Science", "Electrical Engineering", "Mechanical Engineering", "Aerospace", "Chemical Engineering", "Design"],
     "exams": ["JEE Advanced for undergrad", "GATE for grad", "IELTS / TOEFL for international"],
-    "application_url": "https://www.iitb.ac.in/en/education/admissions",
+    "application_url": "https://www.iitb.ac.in",
     "website": "https://www.iitb.ac.in",
     "accent": "from-blue-700 via-indigo-600 to-violet-600",
     "blurb": "Most competitive IIT; lakeside Powai campus and a who's-who alumni list in global tech."
@@ -922,7 +922,7 @@
     "tuition_note": "PGP tuition for two years",
     "courses": ["MBA (PGP)", "Agri-Business Management", "Executive Education", "PhD"],
     "exams": ["CAT / GMAT / GRE", "IELTS / TOEFL for international"],
-    "application_url": "https://www.iima.ac.in/admissions",
+    "application_url": "https://www.iima.ac.in/",
     "website": "https://www.iima.ac.in",
     "accent": "from-rose-600 via-red-500 to-amber-500",
     "blurb": "India's top business school. PGP admits roughly the top 0.1% of CAT test-takers."
@@ -1018,7 +1018,7 @@
     "tuition_note": "Tuition-free for all students, including international",
     "courses": ["Medicine", "Engineering", "Law", "Economics", "Humanities", "Biology"],
     "exams": ["FUVEST entrance exam", "Portuguese for most programs"],
-    "application_url": "https://www5.usp.br/english/admissions/",
+    "application_url": "https://www5.usp.br/english/",
     "website": "https://www5.usp.br",
     "accent": "from-emerald-500 via-lime-400 to-yellow-400",
     "blurb": "Largest university in Latin America. Completely free, intensely competitive FUVEST entrance exam."
@@ -1034,7 +1034,7 @@
     "tuition_note": "Tuition-free, including for international students",
     "courses": ["Medicine", "Law", "Economics", "Philosophy", "Engineering", "Architecture"],
     "exams": ["CBC common basic cycle", "Spanish proficiency"],
-    "application_url": "https://www.uba.ar/internacionales/",
+    "application_url": "https://www.uba.ar/",
     "website": "https://www.uba.ar",
     "accent": "from-sky-400 via-cyan-400 to-white",
     "blurb": "Free public university that has produced five Nobel laureates."
@@ -1065,7 +1065,7 @@
     "tuition_note": "International undergraduate",
     "courses": ["Medicine", "Engineering", "Law", "Business", "Humanities", "Computer Science"],
     "exams": ["NSC / A-levels / IB / SAT", "IELTS / TOEFL if needed"],
-    "application_url": "https://www.uct.ac.za/main/apply",
+    "application_url": "https://www.uct.ac.za/",
     "website": "https://www.uct.ac.za",
     "accent": "from-amber-500 via-orange-500 to-emerald-500",
     "blurb": "Africa's top research university, on a mountain campus overlooking Cape Town."
